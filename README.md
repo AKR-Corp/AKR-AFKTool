@@ -9,7 +9,7 @@
 ![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-AFKTool?label=version&include_prereleases&color=orange)
 ![Platform](https://img.shields.io/badge/plateforme-Windows-blue)
 ![Gratuit](https://img.shields.io/badge/prix-Gratuit-brightgreen)
-[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/softs/AFKTool/fr/)
+[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/afktool/)
 
 </div>
 
@@ -39,7 +39,7 @@ AKR AFKTool est la solution d'automatisation ultime pour vos tâches répétitiv
 👉 **[Télécharger AKR AFKTool](https://dl.akra13.fr/AFKTool)** — 100% gratuit
 
 Retrouvez toutes les informations et le détail des fonctionnalités sur la page officielle du logiciel :
-**[corp.akra13.fr/softs/AFKTool](https://corp.akra13.fr/softs/AFKTool/fr/)**
+**[corp.akra13.fr/produits/afktool/](https://corp.akra13.fr/produits/afktool/)**
 
 ## ℹ️ À propos d'AKR Corp
 
